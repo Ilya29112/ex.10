@@ -1,0 +1,16 @@
+{
+    "name": "user/10",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": ["functions.php"]
+    },
+    "authors": [
+        {
+            "name": "ilya",
+            "email": "ilya@example.com"
+        }
+    ],
+    "require": {}
+}

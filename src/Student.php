@@ -1,5 +1,7 @@
 <?php
 
+namespace App;
+
 class Student
 {
     private string $firstName;
@@ -15,11 +17,10 @@ class Student
 
     public function addGrade(int $grade): void
     {
-        if ($grade >= 1 && $grade <= 5) {
-            $this->grades[] = $grade;
-        } else {
-            throw new InvalidArgumentException("Оценка должна быть от 1 до 5");
+        if ($grade < 1 || $grade > 5) {
+            throw new \InvalidArgumentException("Оценка должна быть от 1 до 5");
         }
+        $this->grades[] = $grade;
     }
 
     public function getAverage(): float
@@ -44,5 +45,10 @@ class Student
     public function getGrades(): array
     {
         return $this->grades;
+    }
+
+    public function getFullName(): string
+    {
+        return $this->firstName . ' ' . $this->lastName;
     }
 }

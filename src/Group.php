@@ -1,6 +1,6 @@
 <?php
 
-require_once 'Student.php';
+namespace App;
 
 class Group
 {
